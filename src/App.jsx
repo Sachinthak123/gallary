@@ -41,7 +41,7 @@ const App = () => {
 
       <div className="flex items-center justify-center p-6 gap-6">
         <button 
-        
+        style={{opacity: index!==1 ? 0.5 : 1}}
         className="bg-blue-600 px-4 py-2 rounded-lg active:scale-95 cursor-pointer "
         
         onClick={()=>{
