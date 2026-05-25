@@ -36,6 +36,7 @@ const App = () => {
 
   return (
     <div className="bg-black h-screen overflow-auto p-10 text-white">
+      <h1 className="font-bold text-4xl flex justify-center underline mb-6">My Gallary</h1>
 
       <div className="flex gap-10 flex-wrap">{printUserData}</div>
 
